@@ -1,17 +1,49 @@
-# mental_health_chat_service
+# Mental Health Chat Service
 
-A new Flutter project.
+**Module:** ST6002CEM – Mobile Application Development
+
+## Project Overview
+
+Mental Health Chat Service is a Flutter-based mobile application designed to provide users with an accessible platform for mental health support through chat services.
+
+## Technology Stack
+
+- **Frontend:** Flutter (Dart)
+- **Backend:** Firebase
+- **Database:** Cloud Firestore
+- **Version Control:** Git and GitHub
+
+## Project Structure
+
+```text
+lib/
+  models/
+  views/
+  viewmodels/
+  repositories/
+  services/
+  widgets/
+  routes/
+  main.dart
+
+test/
+assets/
+```
+
+## Project Status
+
+Initial project setup and configuration.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+To run this project locally:
 
-A few resources to get you started if this is your first Flutter project:
+1. Install Flutter SDK.
+2. Clone this repository.
+3. Navigate to the project directory.
+4. Run `flutter pub get`.
+5. Run `flutter run`.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Developer
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Subhamstha
